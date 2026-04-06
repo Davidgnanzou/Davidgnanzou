@@ -1,0 +1,21 @@
+{  
+  "expo": {  
+    "name": "BankrollTracker",  
+    "slug": "bankroll-tracker",  
+    "version": "1.0.0",  
+    "sdkVersion": "48.0.0",  
+    "platforms": ["ios", "android"],  
+    "ios": {  
+      "bundleIdentifier": "com.yourname.bankrolltracker"  
+    },  
+    "android": {  
+      "package": "com.yourname.bankrolltracker"  
+    },  
+    "web": {  
+      "favicon": "./assets/favicon.png"  
+    },  
+    "extra": {  
+      "apiUrl": "https://api.yourservice.com"  
+    }  
+  }  
+}
